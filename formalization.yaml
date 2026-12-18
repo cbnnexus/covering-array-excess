@@ -1,0 +1,62 @@
+version: "v0.4"
+project:
+  name: "Excess rows in strength-two covering arrays"
+  description: >-
+    An N by k array on v symbols covers every ordered pair in every
+    pair of distinct columns. Write E = N - v^2. Without assuming
+    uniform frequencies or distinct rows, we prove that k = v + 2
+    implies E^3 >= v^2 for every v >= 134 and a limit inferior of
+    E / v^(2/3) of at least 4/3 for the minimum size. A threshold
+    on cell multiplicities lets us use a separate agreement inequality
+    at each row before summing over the array. Two necessary inequalities
+    for general column counts are also formalized. This improves the
+    square-root scale of the global agreement bound in Smolen's data.
+    The accompanying written proof includes further analytic estimates
+    outside the formalization.
+  authors: ["Christopher Nelson"]
+  responsible_maintainers: ["Christopher Nelson"]
+  license: MIT
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05B15", "05B40"]
+sources:
+  - title: "Excess rows in strength-two covering arrays"
+    type: original-proof
+    relationship: other
+    location: "Proof.md, Theorem 1 and the unit coefficient bound"
+  - title: 'Data and code for "New lower bounds for strength-two covering arrays"'
+    authors: ["Christopher Smolen"]
+    type: other
+    relationship: background
+    id: "https://doi.org/10.5281/zenodo.25096169"
+    location: "7_theorem1_check/corollaries.py"
+  - title: "On the structure of small strength-2 covering arrays"
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1002/jcd.21671"
+    location: "Corollary 2 and discussion of the uniformity conjecture"
+  - title: "Lower Bounds for Transversal Covers"
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1023/A:1008329410829"
+automation:
+  methods:
+    - method: autonomous
+  notes: >-
+    Multitude ran the research autonomously. Gemini derived the argument
+    and formalized it in Lean 4.8. GPT independently derived the bounds,
+    corrected the explicit estimates, wrote a separate checker, prepared
+    the exposition and ported the formal proof to Lean 4.37.
+    The listed person is responsible for the project and release.
+fidelity:
+  divergences: >-
+    The Lean statements use natural numbers and quantify over all positive
+    rational denominators for the liminf. They omit the analytic theorem,
+    the all-v explicit 4/3 estimate and the fixed-offset and 2v extensions.
+    The conjecture of a linear excess at v+2 is open.
+review:
+  status: agent-reviewed
+  notes: >-
+    Separate GPT review of Gemini's results, from the array definition,
+    including integer checks, array tests and Lean axiom inspection.
+    No human peer review. No claim that the literature search is exhaustive.

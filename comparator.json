@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CoveringArrayLowerBound.t1_poly",
+    "CoveringArrayLowerBound.t1_nat",
+    "CoveringArrayLowerBound.can_v_plus_2_ge_v23",
+    "CoveringArrayLowerBound.can_v_plus_2_liminf_four_thirds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
