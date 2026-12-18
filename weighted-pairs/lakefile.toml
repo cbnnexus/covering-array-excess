@@ -1,0 +1,11 @@
+name = "weighted_pairs"
+defaultTargets = ["WeightedPairs", "Cube", "Grid"]
+
+[[lean_lib]]
+name = "WeightedPairs"
+
+[[lean_lib]]
+name = "Cube"
+
+[[lean_lib]]
+name = "Grid"
