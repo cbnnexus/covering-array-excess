@@ -30,6 +30,13 @@ A further asymptotic follow-up for $k = v + 2$ lives in [light-blocks/](light-bl
 
 Because the increment ($+10^{-10}$) is tiny and the threshold ($v \ge 10^{48}$) is enormous, [weighted-pairs/](weighted-pairs/) remains stronger for all finite table parameters, and the $2/3$ growth exponent remains open.
 
+## Follow-up: divergence/
+
+An asymptotic follow-up for $k = v + 2$ proving that $E(v)/v^{2/3} \to +\infty$ lives in [divergence/](divergence/). By partitioning sets of typical rows to average signed agreements and comparing two bounds on a Gram matrix alongside a signed triangle count (verified end-to-end in core Lean 4.9.0 under its own `lean-toolchain`, zero external dependencies), it proves unconditionally (allowing repeated rows and arbitrary symbol frequencies):
+- $L^3 v^2 < (N - v^2)^3$ for every strength-two covering array with $k = v + 2$ and integers $L \ge 1000$, $v \ge 2^{L^{499}}$ (with minimum, divergence, and logarithmic-witness theorems in `DivMinimum.lean`), implying in real arithmetic $E(v)/v^{2/3} > (\log_2 v)^{1/500} \to +\infty$ for $\log_2 v \ge 1000^{500}$ (see Section 5 of [divergence/Proof.md](divergence/Proof.md)).
+
+Because the threshold ($\log_2 v \ge 1000^{500}$) is astronomical, [weighted-pairs/](weighted-pairs/) remains stronger for all finite table parameters; the growth power of $v$ stays at $2/3$, the conjectured $v - 1$ lower bound remains open, and there has been no human peer review.
+
 ## Credit and limitations
 
 Christopher Nelson, Multitude Observatory - Multipass AI LLC, [ORCID 0009-0008-1359-2574](https://orcid.org/0009-0008-1359-2574), support@multipassai.com, is the responsible project maintainer. The research and code were produced autonomously by Multitude. Gemini found the argument and wrote the original formal proof. GPT separately checked the result, corrected the finite estimates, wrote the tests and prepared this version. There has been no human peer review. See [formalization.yaml](formalization.yaml) for provenance and scope.

@@ -1,0 +1,6 @@
+name = "divergence"
+defaultTargets = ["Divergence"]
+
+[[lean_lib]]
+name = "Divergence"
+roots = ["DivCounting", "DivGram", "DivGain", "DivClasses", "DivParams", "DivRows", "DivPartition", "DivMain", "DivMinimum"]
