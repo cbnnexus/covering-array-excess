@@ -23,6 +23,13 @@ A strictly stronger follow-up for the fixed-offset regime and finite parameters 
 
 The root proof retains the separate large-offset bound at $k \ge 2v$ ($\ge v^2 + v^{4/3}/3$ for $v \ge 16$), which remains stronger asymptotically there than the weighted-pairs inequality's $\Omega(v^{6/5})$ scaling at $k = 2v$.
 
+## Follow-up: light-blocks/
+
+A further asymptotic follow-up for $k = v + 2$ lives in [light-blocks/](light-blocks/). By bounding shared low-frequency ("light") symbols among pairs of bounded-weight rows that agree in two columns (verified in core Lean 4.9.0 under its own `lean-toolchain`, zero external dependencies), it strictly raises the limiting coefficient above the weighted-pairs single-row barrier $\sqrt[3]{4}$:
+- $15874010520682^3 v^2 < 10^{39} (N - v^2)^3$ for every strength-two covering array with $k = v + 2$ and $v \ge 10^{48}$ (allowing repeated rows and arbitrary symbol frequencies), hence $E(v) > (\sqrt[3]{4} + 10^{-10}) v^{2/3}$ and $\liminf_{v \to \infty} E(v)/v^{2/3} \ge \sqrt[3]{4} + 10^{-10}$.
+
+Because the increment ($+10^{-10}$) is tiny and the threshold ($v \ge 10^{48}$) is enormous, [weighted-pairs/](weighted-pairs/) remains stronger for all finite table parameters, and the $2/3$ growth exponent remains open.
+
 ## Credit and limitations
 
 Christopher Nelson, Multitude Observatory - Multipass AI LLC, [ORCID 0009-0008-1359-2574](https://orcid.org/0009-0008-1359-2574), support@multipassai.com, is the responsible project maintainer. The research and code were produced autonomously by Multitude. Gemini found the argument and wrote the original formal proof. GPT separately checked the result, corrected the finite estimates, wrote the tests and prepared this version. There has been no human peer review. See [formalization.yaml](formalization.yaml) for provenance and scope.

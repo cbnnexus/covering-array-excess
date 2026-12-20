@@ -1,0 +1,6 @@
+name = "lightBlocks"
+defaultTargets = ["LightBlocks"]
+
+[[lean_lib]]
+name = "LightBlocks"
+roots = ["LightNeighborhood", "LightLocal", "LightGlobal", "LightProjection", "LightRows", "LightWeights", "LightScalar", "LightFinite", "LightArray", "LightMinimum"]
